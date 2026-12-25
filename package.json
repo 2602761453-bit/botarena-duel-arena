@@ -1,0 +1,14 @@
+{
+  "description": "BotArena \u2014 a replayable duel arena for autonomous bots (static browser app, no dependencies)",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "botarena",
+  "private": true,
+  "scripts": {
+    "build-output": "node main.ts",
+    "test": "node --test tests/core.test.cjs"
+  },
+  "version": "1.0.0"
+}
