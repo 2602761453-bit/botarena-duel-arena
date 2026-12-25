@@ -1,14 +1,11 @@
 {
-  "description": "BotArena \u2014 a replayable duel arena for autonomous bots (static browser app, no dependencies)",
-  "engines": {
-    "node": ">=22"
-  },
+  "description": "Replayable duel arena for autonomous bots \u2014 make.fun BotArena entry",
   "license": "MIT",
-  "name": "botarena",
+  "name": "botarena-duel-arena",
   "private": true,
   "scripts": {
-    "build-output": "node main.ts",
-    "test": "node --test tests/core.test.cjs"
+    "test": "node --test tests/engine.test.cjs"
   },
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "type": "module"
 }
